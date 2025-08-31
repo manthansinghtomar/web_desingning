@@ -1,0 +1,122 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+nav{
+    background: white;
+    width: 100%;
+    height: 65px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 91px;
+    position: fixed;
+    top: 0;
+    z-index: 1;
+}
+.menu a{
+    text-decoration: none;
+    text-transform: uppercase;
+    color: #ff2b85;
+    padding: 0 10px;
+    font-weight: bold;
+
+}
+.menu button{
+    width: 120px;
+    height: 35px;
+    background: #ff2b85;
+    border: none;
+    color: white;
+    font-weight: 900;
+    font-size: 18px;
+    border-radius: 23px;
+}
+.banner{
+    background: linear-gradient(rgba(0, 0, 0,0.7)),url(/image/about-foodpanda-1920x539.jpeg);
+    width: 100%;
+    height: 400px;
+    background-position: center;
+    background-size: cover;
+}
+.banner h1{
+    text-align: center;
+    font-size: 50px;
+    color: white;
+    background: rgba(0, 0, 0, 0.6);
+    position: relative;
+    top: 135px;
+    width: 40%;
+    margin: auto;
+}
+.news{
+    width: 100%;
+    height: 50px;
+    background: linear-gradient(to right,#ff007c,black);
+    color: white;
+}
+.news marquee{
+    font-size: 25px;
+    text-transform: uppercase;
+    line-height: 50px;
+}
+.about{
+    padding: 130px 200px;
+    text-align: center;
+    background: #dcdcdc;
+}
+.about h2{
+    font-size: 40px;
+    text-transform: capitalize;
+    word-spacing: 1px;
+    text-shadow: 3px 3px 3px #aa6c6c;
+    margin-bottom: 10px;
+}
+.about p{
+    line-height: 22px;
+    word-spacing: 1px;
+    letter-spacing: 1px;
+    font-family: sans-serif;
+    margin-bottom: 2px;
+}
+.about button{
+    padding: 20px 60px;
+    background: #ff2b85;
+    border: none;
+    border-radius: 41px;
+    color: white;
+    font-size: 18px;
+}
+.press{
+    padding: 140px 200px;
+    text-align: center;
+    background: linear-gradient(rgba(0, 0, 0,0.7)),url(/image/kanika.jpeg);
+    width: 100%;
+    height: 400px;
+    background-position: center;
+    background-size: cover;
+    color: white;
+}
+.press h2{
+    font-size: 40px;
+    text-transform: capitalize;
+    word-spacing: 1px;
+    text-shadow: 3px 3px 3px #aa6c6c;
+    margin-bottom: 10px;
+}
+.press p{
+    line-height: 22px;
+    word-spacing: 1px;
+    letter-spacing: 1px;
+    font-family: sans-serif;
+    margin-bottom: 2px;
+}
+.press button{
+    padding: 20px 60px;
+    background: #ff2b85;
+    border: none;
+    border-radius: 41px;
+    color: white;
+    font-size: 18px;
+}

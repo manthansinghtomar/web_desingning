@@ -1,0 +1,19 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../revision sets"
+		},
+		{
+			"path": "../firstfiddle"
+		},
+		{
+			"path": "../Bootstrap"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "firstfiddle"
+	}
+}

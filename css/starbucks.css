@@ -1,0 +1,222 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+nav{
+    background: white;
+    width: 100%;
+    height: 100px;
+    display: flex;
+    align-items: center;
+}
+.imga{
+    width: 50px;
+    margin: 20px 50px;
+}
+.menu a{
+    text-decoration: none;
+    color: black;
+    text-transform: uppercase;
+    padding: 10px 10px;
+    font-family: monospace;
+    font-size: 19px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+.loco{
+    color: black;
+    text-decoration: none;
+    font-size: 16px;
+    font-family: sans-serif;
+    font-weight: bold;
+}
+.location{
+    padding-left: 500px;
+}
+.location button{
+    margin-left: 25px;
+    color: black;
+    background: white;
+    padding: 8px 15px;
+    border-radius: 25px;
+    border-width: 1px;
+    font-weight: bold;
+    font-family: sans-serif;
+    font-size: 15px;     
+}
+.join button{
+     border: none;
+    margin-left: 25px;
+     color: white;
+    background: black;
+    padding: 10px 20px;
+    border-radius: 25px;
+    font-weight: bold;
+}
+.fa-solid{
+    padding: 10px;
+    font-size: 25px;
+}
+.banner .banner-item{
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    margin-top: 20px;
+}
+.banner .banner-item img{
+    width: 50vw;
+}
+.banner .banner-text{
+text-align: center;
+margin: 0 7%;
+}
+.banner-text h1{
+    font-size: 50px;
+    margin-bottom: 30px;
+    font-family: sans-serif;
+    letter-spacing: 2px;
+}
+.banner-text p{
+    font-size: 24px;
+    font-weight: 500;
+    margin-bottom: 50px;
+    font-family: sans-serif;
+    letter-spacing: 1px;
+    line-height: 35px;
+
+}
+.banner .banner-text button{
+    padding: 10px 25px;
+    border-radius: 25px;
+    font-weight: bold;
+    border: 1px solid black;
+    font-size: 15px;
+}
+hr{
+    border-top: 2px solid ;
+    color: whitesmoke;
+    box-shadow: 2px 2px 2px gray;
+}
+.banner .disc{
+margin: 0 24%;
+text-align: center;
+margin-top: 60px;
+margin-bottom: 60px;
+font-family: sans-serif;
+line-height: 25px;
+font-weight: 100;
+color: rgb(33 33 33);
+}
+.foot{
+    display: flex;
+    margin-bottom: 50px;
+}
+.foot .about h2{
+    padding: 20px 35px;
+    font-family: sans-serif;
+    font-size: 22px;
+    font-weight: 400;
+    color: rgb(33 33 33);
+    text-transform: capitalize;
+}
+.foot .about h3{
+    padding: 10px 32px;
+    font-family: sans-serif;
+    font-weight: 400;
+    font-size: 17px;
+    color: rgb(107 107 126);
+    text-transform: capitalize;
+}
+.foot .career h2{
+    padding: 20px 35px;
+    font-family: sans-serif;
+    font-size: 22px;
+    font-weight: 400;
+    color: rgb(33 33 33);
+    text-transform: capitalize;
+}
+.foot .career h3{
+ padding: 10px 32px;
+    font-family: sans-serif;
+    font-weight: 400;
+    font-size: 17px;
+    color: rgb(107 107 126);
+    text-transform: capitalize;
+}
+.foot .social h2{
+     padding: 20px 35px;
+    font-family: sans-serif;
+    font-size: 22px;
+    font-weight: 400;
+    color: rgb(33 33 33);
+    text-transform: capitalize;
+}
+.foot .social h3{
+     padding: 10px 32px;
+    font-family: sans-serif;
+    font-weight: 400;
+    font-size: 17px;
+    color: rgb(107 107 126);
+    text-transform: capitalize;
+}
+.foot .business h2{
+    padding: 20px 35px;
+    font-family: sans-serif;
+    font-size: 22px;
+    font-weight: 400;
+    color: rgb(33 33 33);
+    text-transform: capitalize;
+}
+.foot .business h3{
+    padding: 10px 32px;
+    font-family: sans-serif;
+    font-weight: 400;
+    font-size: 17px;
+    color: rgb(107 107 126);
+    text-transform: capitalize;
+}
+.foot .order h2{
+     padding: 20px 35px;
+    font-family: sans-serif;
+    font-size: 22px;
+    font-weight: 400;
+    color: rgb(33 33 33);
+    text-transform: capitalize;
+}
+.foot .order h3{
+    padding: 10px 32px;
+    font-family: sans-serif;
+    font-weight: 400;
+    font-size: 17px;
+    color: rgb(107 107 126);
+    text-transform: capitalize;
+}
+.logo a{
+    padding: 10px;
+    font-size: 30px;
+}
+.logo{
+    margin-left: 25px;
+}
+.notice h3{
+    padding: 10px 10px;
+    font-family: sans-serif;
+    font-weight: 400;
+    font-size: 17px;
+    color: rgb(33 33 33);
+    text-transform: capitalize;
+}
+.notice{
+    margin-top: 25px;
+}
+.copy h3{
+    color: gray;
+    font-family: sans-serif;
+    font-size: 15px;
+    font-weight: 200;
+}
+.copy{
+    margin-left: 32px;
+    margin-bottom: 35px;
+}
